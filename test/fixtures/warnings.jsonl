@@ -1,0 +1,4 @@
+{"type":"throw","id":"d1","segment":20,"multiplier":1,"ts":1000}
+{"type":"throw","id":"d1","segment":5,"multiplier":1,"ts":2000}
+{"type":"correction","id":"zz","segment":20,"multiplier":3,"ts":3000}
+{"type":"correction","id":"d1","segment":20,"multiplier":3,"ts":4000}

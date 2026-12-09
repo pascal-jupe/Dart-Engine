@@ -1,0 +1,8 @@
+{"type":"throw","id":"d1","segment":20,"multiplier":3,"ts":1000}
+{"type":"throw","id":"d2","segment":21,"multiplier":1,"ts":2000}
+{"type":"throw","id":"d3","segment":25,"multiplier":3,"ts":3000}
+{"type":"throw","id":"d4","segment":5,
+{"type":"throw","id":"d5","segment":25,"multiplier":2,"ts":5000}
+{"type":"throw","id":"d6","segment":0,"multiplier":0,"ts":6000}
+{"type":"correction","id":"d1","segment":25,"multiplier":0,"ts":7000}
+{"type":"correction","id":"d1","segment":0,"multiplier":0,"ts":8000}

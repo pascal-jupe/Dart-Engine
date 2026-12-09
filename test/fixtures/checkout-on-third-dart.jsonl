@@ -1,0 +1,6 @@
+{"type":"throw","id":"d1","segment":10,"multiplier":1,"ts":1000}
+{"type":"throw","id":"d2","segment":10,"multiplier":1,"ts":2000}
+{"type":"throw","id":"d3","segment":10,"multiplier":2,"ts":3000}
+{"type":"takeout_start","ts":4000}
+{"type":"takeout_end","ts":6000}
+{"type":"takeout_end","ts":8000}

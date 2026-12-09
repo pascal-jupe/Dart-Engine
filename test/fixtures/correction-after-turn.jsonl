@@ -1,0 +1,11 @@
+{"type":"throw","id":"a1","segment":20,"multiplier":3,"ts":1000}
+{"type":"throw","id":"a2","segment":5,"multiplier":1,"ts":2000}
+{"type":"throw","id":"a3","segment":5,"multiplier":1,"ts":3000}
+{"type":"takeout_start","ts":4000}
+{"type":"takeout_end","ts":6000}
+{"type":"throw","id":"b1","segment":1,"multiplier":1,"ts":7000}
+{"type":"throw","id":"b2","segment":1,"multiplier":1,"ts":8000}
+{"type":"throw","id":"b3","segment":1,"multiplier":1,"ts":9000}
+{"type":"takeout_start","ts":10000}
+{"type":"takeout_end","ts":12000}
+{"type":"correction","id":"a1","segment":20,"multiplier":1,"ts":13000}
